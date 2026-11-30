@@ -17,7 +17,7 @@ permalink: /skills/
 
 ### [imprintomeR](https://github.com/hongjianjin/imprintomeR)
 <img
-  src="https://raw.githubusercontent.com/hongjianjin/imprintomeR/main/images/logo_small.png"
+  src="https://github.com/hongjianjin/imprintomeR/blob/main/man/figures/logo_small.png"
   alt="imprintomeR logo"
   width="150"
 />
