@@ -17,18 +17,18 @@ permalink: /skills/
 
 ### [imprintomeR](https://github.com/hongjianjin/imprintomeR)
 <img
-  src="https://raw.githubusercontent.com/hongjianjin/imprintomeR/master/images/logo_small.png"
+  src="https://raw.githubusercontent.com/hongjianjin/imprintomeR/main/images/logo_small.png"
   alt="imprintomeR logo"
   width="150"
 />
 
-- <a href="https://github.com/hongjianjin/imprintomeR"><i class='fab fa-github'></i>Repository</a>
-- <a href="https://github.com/hongjianjin/imprintomeR/tree/master/skills/imprintomer">Skill</a>
+- <a href="https://github.com/hongjianjin/imprintomeR-agent"><i class='fab fa-github'></i>Repository</a>
+- <a href="https://github.com/hongjianjin/imprintomeR-agent/tree/main/skills/imprintomer">Skill</a>
 - <a href="https://github.com/hongjianjin">Maintainer (Hongjian Jin)</a>
 
 #### Purpose
 
-Agent-oriented skill repository for helping users run the [imprintomeR](https://github.com/hongjianjin/imprintomeR) R workflow for methylation-array quality control, genomic-imprinting analysis, and publication-quality visualization.
+Agent-oriented skill repository for helping users run the [imprintomeR](https://github.com/hongjianjin/imprintomeR-agent) R workflow for methylation-array quality control, genomic-imprinting analysis, and publication-quality visualization.
 
 #### Usage For AI Agent
 
